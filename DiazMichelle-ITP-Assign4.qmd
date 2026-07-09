@@ -1,0 +1,79 @@
+---
+title: "ITP-Shopify Store - Assignment 4 - Collections and Navigation"
+author: "Michelle Diaz"
+date: July 9, 2026
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+## Collections and Categories
+
+::: callout-note
+## Practice Store Notice
+
+This is a practice store created for educational purposes only. It does not process real payments or conduct real transactions, and it is not affiliated with the official CPP Farm Store.
+:::
+
+I organized the store's products into four collections to make browsing simple and intuitive:
+
+| Collection | Products |
+|------------------------------------|------------------------------------|
+| **Gift Baskets** | CPP Snack Box, Farmhouse Pasta Kit, Harvest Gift Box, Build-Your-Own Basket |
+| **Jams & Preserves** | Strawberry Jam |
+| **Pickled Goods** | Pickled Garlic, Pickles |
+| **Sauces** | Spaghetti Sauce |
+
+## Setup Evidence
+
+The screenshots below document the collections in the Shopify admin, the collection pages on the storefront, and the main navigation menu.
+
+![Collections in the Shopify admin](GiftBaskets-Collection-Admin.png){#fig-admin}
+![Collections in the Shopify admin](PickledGoods-Collection-Admin.png){#fig-admin}
+![Collections in the Shopify admin](Preserves-Collection-Admin.png){#fig-admin}
+![Collections in the Shopify admin](Sauce-Collection-Admin.png){#fig-admin}
+
+*Collections as set up in the Shopify admin (see @fig-storefront).*
+
+
+![Collection page on the storefront](Giftbaskets-storefront.png){#fig-storefront}
+![Collection page on the storefront](Pickledgood_Storefront.png){#fig-storefront}
+![Collection page on the storefront](Preserves-storefront.png){#fig-storefront}
+![Collection page on the storefront](Sauces-Storefront.png){#fig-storefront}
+
+*A collection page as customers see it on the storefront (see @fig-storefront).*
+
+![Main navigation menu on the storefront](Navigation-Page.png){#fig-nav}
+
+*The main navigation menu on the storefront (see @fig-nav).*
+
+## Merchandising Logic Explanation
+
+I divided the products into specific collections based on what each product is. The four collections are Sauces, Jams & Preserves, Pickled Goods, and Gift Baskets. Organizing them this way creates UX-friendly navigation that makes it easy for customers to find what they are looking for rather than having to search. Since this practice site only consists of eight products, browsing would be manageable either way, but for a larger business this kind of organization is essential to streamline searchability on the site. It is also a great way to keep track of where each product lives within the store.
+
+## Customer Experience Explanation
+
+Placing items into collections makes the store more user-friendly and easier to visualize. I featured the collections on my main homepage as the second section, so once users arrive on the site, they can immediately see what we offer and browse by category. This means that if a customer wants a specific item, or simply wants to browse pickled goods, they can navigate directly to that collection without having to scan through the entire product list.
+
+## CPP Farm Store Application Reflection
+
+This is a valuable skill that CPP Farm Store could refine. The store already organizes its products by category, but currently that organization is only visible for in-store pickup. Displaying those collections directly on their homepage would make the online experience much easier to navigate. Featuring clear categories up front would help customers find what they are looking for quickly and improve the overall browsing experience.
+
+## Appendix
+
+::: panel-tabset
+### GitHub Page
+
+<https://michelleeediazzz.github.io/your-repo/>
+
+### GitHub Repo
+
+<https://github.com/MichelleeeDiazzz/your-repo>
+:::
